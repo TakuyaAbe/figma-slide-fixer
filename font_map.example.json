@@ -1,0 +1,17 @@
+{
+  "fontMap": {
+    "Inter": "游ゴシック"
+  },
+  "themeFonts": {
+    "majorFont": {
+      "latin": "游ゴシック",
+      "ea": "游ゴシック",
+      "cs": "游ゴシック"
+    },
+    "minorFont": {
+      "latin": "游ゴシック",
+      "ea": "游ゴシック",
+      "cs": "游ゴシック"
+    }
+  }
+}
